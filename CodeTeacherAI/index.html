@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeTeacher AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CodeTeacher <span>AI</span></h1>
+        <p>Your Personal AI Coding Teacher ❤️</p>
+    </header>
+
+    <main>
+        <section class="editor">
+            <h2>Paste Your Code</h2>
+
+            <label for="language">Select Language</label>
+            <select id="language">
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+                <option value="c">C</option>
+            </select>
+
+            <textarea id="code" placeholder="Paste your code here..."></textarea>
+
+            <label for="voiceLanguage">Explanation Language</label>
+            <select id="voiceLanguage">
+                <option value="te">Telugu</option>
+                <option value="en">English</option>
+            </select>
+
+            <button id="explainBtn">Explain My Code</button>
+        </section>
+
+        <section class="result">
+            <h2>Teacher Explanation</h2>
+            <div id="output">
+                Your code explanation will appear here.
+            </div>
+
+            <button id="speakBtn">🔊 Listen Explanation</button>
+            <button id="stopBtn">⏹ Stop Voice</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for Coding Students</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
